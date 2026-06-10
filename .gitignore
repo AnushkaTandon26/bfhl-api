@@ -1,0 +1,10 @@
+target/
+.mvn/wrapper/dists/
+!.mvn/wrapper/maven-wrapper.properties
+*.log
+*.pdf
+.sixth/
+.env
+.idea/
+.vscode/
+*.iml
