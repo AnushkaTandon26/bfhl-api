@@ -1,0 +1,8 @@
+target/
+.git/
+.mvn/wrapper/dists/
+*.log
+*.pdf
+.sixth/
+.idea/
+.vscode/
